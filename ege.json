@@ -1,0 +1,352 @@
+{
+  "auto_collect": [
+    "bond",
+    "rifle_ammo",
+    "shotgun_shells",
+    "revolver_ammo"
+  ],
+  "auto_sack": [
+    "bond",
+    "rifle_ammo",
+    "shotgun_shells",
+    "revolver_ammo"
+  ],
+  "items": {
+    "valuables": [
+      "strange_mask",
+      "gold_nugget",
+      "gold_bar",
+      "gold_statue",
+      "gold_painting",
+      "gold_cup",
+      "gold_plate",
+      "gold_pocket_watch",
+      "silver_nugget",
+      "silver_bar",
+      "silver_statue",
+      "silver_painting",
+      "silver_cup",
+      "silver_plate",
+      "silver_pocket_watch",
+      "stone_statue"
+    ],
+    "entities": [
+      "brain_jar"
+    ],
+    "weapons": [
+      "jade_sword",
+      "vampire_knife",
+      "elephant_rifle",
+      "crucifix",
+      "holy_water",
+      "rifle",
+      "bolt_action_rifle",
+      "navy_revolver",
+      "sawed_off_shotgun",
+      "shotgun",
+      "cavalry_sword",
+      "tomahawk",
+      "revolver",
+      "mauser"
+    ],
+    "armor": [
+      "armor_chestplate",
+      "armor_helmet",
+      "armor_pauldron_left",
+      "armor_pauldron_right"
+    ],
+    "junk": [
+      "barrel",
+      "chair",
+      "rope",
+      "wheel",
+      "book",
+      "banjo",
+      "teapot",
+      "vase_1",
+      "vase_2",
+      "glass_bottle",
+      "wood_painting"
+    ],
+    "special": [
+      "snake_oil",
+      "bandage",
+      "bond",
+      "jade_tablet_1",
+      "jade_tablet_2",
+      "jade_tablet_3",
+      "jade_tablet_4",
+      "horse_cart"
+    ]
+  },
+  "esp_mobs": [
+    {
+      "category": "Zombies",
+      "mobs": [
+        {
+          "name": "Sheriff Zombie",
+          "model": "Model_ZombieSheriff",
+          "paths": [
+            "Towns.SmallTownTemplate.ZombiePart.Zombies",
+            "Towns.MediumTownTemplate.ZombiePart.Zombies",
+            "Towns.LargeTownTemplate.ZombiePart.Zombies",
+            "RandomBuildings.Doctor.StandaloneZombiePart.Zombies",
+            "RandomBuildings.DoctorDestroyed.StandaloneZombiePart.Zombies",
+            "RandomBuildings.House.StandaloneZombiePart.Zombies"
+          ]
+        },
+        {
+          "name": "Miner Zombie",
+          "model": "Model_ZombieMiner",
+          "paths": [
+            "Towns.MediumTownTemplate.ZombiePart.Zombies",
+            "Towns.LargeTownTemplate.ZombiePart.Zombies",
+            "RandomBuildings.Doctor.StandaloneZombiePart.Zombies",
+            "RandomBuildings.DoctorDestroyed.StandaloneZombiePart.Zombies",
+            "RandomBuildings.House.StandaloneZombiePart.Zombies",
+            "Towns.SmallTownTemplate.ZombiePart.Zombies"
+          ]
+        },
+        {
+          "name": "Runner Zombie",
+          "model": "Model_Runner",
+          "paths": [
+            "Towns.SmallTownTemplate.ZombiePart.Zombies",
+            "Towns.MediumTownTemplate.ZombiePart.Zombies",
+            "Towns.LargeTownTemplate.ZombiePart.Zombies",
+            "NightEnemies",
+            "RandomBuildings.Doctor.StandaloneZombiePart.Zombies",
+            "RandomBuildings.DoctorDestroyed.StandaloneZombiePart.Zombies",
+            "RandomBuildings.House.StandaloneZombiePart.Zombies"
+          ]
+        },
+        {
+          "name": "Walker Zombie",
+          "model": "Model_Walker",
+          "paths": [
+            "RandomBuildings.Doctor.StandaloneZombiePart.Zombies",
+            "RandomBuildings.DoctorDestroyed.StandaloneZombiePart.Zombies",
+            "RandomBuildings.House.StandaloneZombiePart.Zombies",
+            "Towns.LargeTownTemplate.ZombiePart.Zombies",
+            "Towns.MediumTownTemplate.ZombiePart.Zombies",
+            "Towns.SmallTownTemplate.ZombiePart.Zombies"
+          ]
+        },
+        {
+          "name": "Armored Zombie",
+          "model": "Model_ArmoredZombie",
+          "paths": [
+            "Towns.SmallTownTemplate.ZombiePart.Zombies",
+            "RandomBuildings.DoctorDestroyed.StandaloneZombiePart.Zombies",
+            "RandomBuildings.Doctor.StandaloneZombiePart.Zombies",
+            "RandomBuildings.House.StandaloneZombiePart.Zombies",
+            "Towns.LargeTownTemplate.ZombiePart.Zombies",
+            "Towns.MediumTownTemplate.ZombiePart.Zombies"
+          ]
+        },
+        {
+          "name": "Acid Skeleton",
+          "model": "Model_AcidSkeleton",
+          "paths": [
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Night Creatures",
+      "mobs": [
+        {
+          "name": "Vampire",
+          "model": "Model_Vampire",
+          "paths": [
+            "RuntimeEntities",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals",
+            "NightEnemies"
+          ]
+        },
+        {
+          "name": "Werewolf",
+          "model": "Model_Werewolf",
+          "paths": [
+            "RuntimeEntities",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals",
+            "NightEnemies"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "NPCs",
+      "mobs": [
+        {
+          "name": "Banker",
+          "model": "Model_Banker",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Outlaws",
+      "mobs": [
+        {
+          "name": "Revolver Outlaw",
+          "model": "Model_RevolverOutlaw",
+          "paths": [
+            "RuntimeItems",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        },
+        {
+          "name": "Rifle Outlaw",
+          "model": "Model_RifleOutlaw",
+          "paths": [
+            "RuntimeItems",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        },
+        {
+          "name": "Shotgun Outlaw",
+          "model": "Model_ShotgunOutlaw",
+          "paths": [
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Animals",
+      "mobs": [
+        {
+          "name": "Wolf",
+          "model": "Model_Wolf",
+          "paths": [
+            "RuntimeEntities",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        },
+        {
+          "name": "Bear",
+          "model": "Model_Bear",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "Horse",
+          "model": "Model_Horse",
+          "paths": [
+            "",
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        },
+        {
+          "name": "Death Horse",
+          "model": "Model_DeathHorse",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "War Horse",
+          "model": "Model_WarHorse",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "Famine Horse",
+          "model": "Model_FamineHorse",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "Pestilence Horse",
+          "model": "Model_PestilenceHorse",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "Reindeer",
+          "model": "Model_Reindeer",
+          "paths": [
+            "Baseplates.Baseplate16.CenterBaseplate.Animals"
+          ]
+        },
+        {
+          "name": "Unicorn",
+          "model": "Model_Unicorn",
+          "paths": [
+            "Baseplates.Baseplate16.CenterBaseplate.Animals",
+            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Knights",
+      "mobs": [
+        {
+          "name": "Covenant Knight",
+          "model": "Model_CovenantKnight",
+          "paths": [
+            "RuntimeEntities",
+            "StillwaterPrison.Enemies"
+          ]
+        },
+        {
+          "name": "Covenant Archer",
+          "model": "Model_CovenantArcher",
+          "paths": [
+            "StillwaterPrison.Enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Giants",
+      "mobs": [
+        {
+          "name": "Goliath",
+          "model": "Model_Goliath",
+          "paths": [
+            "RuntimeEntities"
+          ]
+        }
+      ]
+    }
+  ],
+  "contributors": [
+    { "name": "RINGTA", "role": "Owner" },
+    { "name": "BUBLIK6241", "role": "Co Owner" },
+    { "name": "Haru", "role": "Co Owner" },
+    { "name": "pineapple.juceismypookie", "role": "Developer" },
+    { "name": "mr_bloxy_god.5", "role": "Contributor" },
+    { "name": "takeflighttofight", "role": "Contributor" },
+    { "name": "Hop", "role": "Contributor" }
+  ],
+  "content_creators": [
+    { "name": "AlexScripter", "role": "Top Creator" },
+    { "name": "LeyDMurphy", "role": "Top Creator" },
+    { "name": "Roibox", "role": "Top Creator" },
+    { "name": "elicited", "role": "Top Creator" },
+    { "name": "itsadam4896", "role": "Top Creator" },
+    { "name": "Ray", "role": "Top Creator" },
+    { "name": "Something", "role": "Top Creator" },
+    { "name": "carlmcken", "role": "Creator" },
+    { "name": "senpai_444_yt", "role": "Creator" },
+    { "name": "baconhaxer1", "role": "Creator" }
+  ]
+}
