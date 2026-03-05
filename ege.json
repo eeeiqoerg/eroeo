@@ -151,6 +151,20 @@
             "Baseplates.Baseplate16.CenterBaseplate.Animals",
             "Baseplates.Baseplate24.CenterBaseplate.Animals"
           ]
+        },
+        {
+          "name": "Zombie Revolver Officer",
+          "model": "Model_ZombieRevolverOfficer",
+          "paths": [
+            "FortConstitution.Enemies.Model_ZombieRevolverOfficer"
+          ]
+        },
+        {
+          "name": "Zombie Sword Officer",
+          "model": "Model_ZombieSwordOfficer",
+          "paths": [
+            "FortConstitution.Enemies.Model_ZombieSwordOfficer"
+          ]
         }
       ]
     },
@@ -187,6 +201,13 @@
           "model": "Model_Banker",
           "paths": [
             "RuntimeEntities"
+          ]
+        },
+        {
+          "name": "Captain Prescott",
+          "model": "Model_CaptainPrescott",
+          "paths": [
+            "FortConstitution.Enemies.Model_CaptainPrescott"
           ]
         }
       ]
@@ -247,7 +268,8 @@
           "paths": [
             "",
             "Baseplates.Baseplate16.CenterBaseplate.Animals",
-            "Baseplates.Baseplate24.CenterBaseplate.Animals"
+            "Baseplates.Baseplate24.CenterBaseplate.Animals",
+            "Baseplates.Baseplate30.CenterBaseplate.Animal"
           ]
         },
         {
